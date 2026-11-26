@@ -1,0 +1,27 @@
+Metric,Value
+Total raw predictions,142
+Predictions used for analysis,141
+LOW predictions,62
+MEDIUM predictions,62
+HIGH predictions,17
+LOW percentage,43.97163120567376
+MEDIUM percentage,43.97163120567376
+HIGH percentage,12.056737588652481
+Mean confidence,0.5824255319148935
+Median confidence,0.5688
+Minimum confidence,0.1705
+Maximum confidence,0.9297
+Mean LOW probability,0.4329673758865248
+Mean MEDIUM probability,0.3838432624113475
+Mean HIGH probability,0.18319078014184398
+Maximum HIGH probability,0.6617
+Windows with HIGH probability >= 0.50,8
+Prediction transitions,14
+Longest continuous state,LOW
+Longest continuous state windows,38
+HIGH prediction windows,17
+Mean inference latency (ms),110.67971631205674
+Median inference latency (ms),63.91
+P95 inference latency (ms),220.55
+Minimum inference latency (ms),48.73
+Maximum inference latency (ms),526.82

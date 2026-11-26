@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro
+Multimodal CNN-GRU,0.9047619047619048,0.9259259259259259,0.9047619047619048,0.9027777777777778

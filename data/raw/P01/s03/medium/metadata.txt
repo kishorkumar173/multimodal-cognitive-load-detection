@@ -1,0 +1,5 @@
+participant_id=p01
+session_id=s03
+condition=medium
+created_at=2026-09-21T19:56:30.848109
+session_duration=180

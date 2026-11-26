@@ -1,0 +1,5 @@
+participant_id=p01
+session_id=s01
+condition=baseline
+created_at=2026-09-21T19:29:49.080257
+session_duration=180

@@ -1,0 +1,17 @@
+{
+  "session_id": "SESSION_20260922_135118",
+  "created_at": "2026-09-22 13:55:07",
+  "duration_seconds": 137.04000000000002,
+  "dominant_state": "LOW",
+  "total_windows": 28,
+  "low": 16,
+  "medium": 9,
+  "high": 3,
+  "low_percent": 57.14285714285714,
+  "medium_percent": 32.142857142857146,
+  "high_percent": 10.714285714285714,
+  "mean_confidence": 0.5562607142857143,
+  "median_latency": 313.57,
+  "p95_latency": 541.231,
+  "transitions": 4
+}

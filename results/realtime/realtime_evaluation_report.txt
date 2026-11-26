@@ -1,0 +1,68 @@
+====================================================
+REAL-TIME COGNITIVE LOAD EVALUATION REPORT
+====================================================
+
+Dataset:
+results/realtime/live_predictions.csv
+
+IMPORTANT:
+This evaluation represents a P01 personalized/pilot real-time experiment. It should not be interpreted as evidence of subject-independent generalization.
+
+----------------------------------------------------
+1. PREDICTION DISTRIBUTION
+----------------------------------------------------
+LOW: 62 windows (43.97%)
+MEDIUM: 62 windows (43.97%)
+HIGH: 17 windows (12.06%)
+
+----------------------------------------------------
+2. MODEL CONFIDENCE
+----------------------------------------------------
+Mean confidence: 0.5824
+Median confidence: 0.5688
+Minimum confidence: 0.1705
+Maximum confidence: 0.9297
+
+----------------------------------------------------
+3. CLASS PROBABILITY STATISTICS
+----------------------------------------------------
+Mean LOW probability: 0.4330
+Mean MEDIUM probability: 0.3838
+Mean HIGH probability: 0.1832
+Maximum HIGH probability: 0.6617
+HIGH probability >= 0.50: 8 windows
+
+----------------------------------------------------
+4. STATE TRANSITIONS
+----------------------------------------------------
+Prediction transitions: 14
+Longest continuous state: LOW
+Longest continuous state duration: 38 windows
+
+----------------------------------------------------
+5. HIGH LOAD PERIOD
+----------------------------------------------------
+HIGH prediction windows: 17
+First HIGH window: 33
+Last HIGH window: 116
+Approximate HIGH period: 168.10s - 585.49s
+
+----------------------------------------------------
+6. REAL-TIME LATENCY
+----------------------------------------------------
+Mean latency: 110.68 ms
+Median latency: 63.91 ms
+P95 latency: 220.55 ms
+Minimum latency: 48.73 ms
+Maximum latency: 526.82 ms
+
+----------------------------------------------------
+7. INTERPRETATION
+----------------------------------------------------
+The real-time system generated predictions across the LOW, MEDIUM and HIGH cognitive-load classes during the analyzed pilot session.
+
+The probability trends provide additional information about model uncertainty beyond the hard class prediction alone.
+
+Inference latency is reported using mean, median and 95th-percentile latency. The first prediction was excluded from this analysis as a model warm-up prediction.
+
+The current evaluation should be described as personalized/pilot real-time validation because the current dataset contains one participant. Therefore, it does not establish generalization to unseen participants.
